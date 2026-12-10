@@ -20,7 +20,7 @@ An AI-powered Resume Analyzer that helps job seekers evaluate their resumes agai
 https://sayali26-web-smart-application-tracking-system-app-lfjnsr.streamlit.app/
 
 ## GitHub Repository
-[View Source Code](PASTE_YOUR_GITHUB_REPOSITORY_URL_HERE)
+https://github.com/sayali26-web/Smart-Application-Tracking-System
 
 ## Project Purpose
 The goal of this project is to help job seekers improve their resumes and understand how well their profiles match specific job requirements.
