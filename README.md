@@ -1,4 +1,4 @@
-# Smart Application Tracking System
+# AI-Resume-Analyzer
 
 An AI-powered Resume Analyzer that helps job seekers evaluate their resumes against job descriptions.
 
