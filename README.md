@@ -17,7 +17,7 @@ An AI-powered Resume Analyzer that helps job seekers evaluate their resumes agai
 - ReportLab
 
 ## Live Demo
-https://sayali26-web-smart-application-tracking-system-app-lfjnsr.streamlit.app/
+https://sayali26-web-ai-resume-analyzer-app-26dr5u.streamlit.app/
 
 ## GitHub Repository
 https://github.com/sayali26-web/Smart-Application-Tracking-System
